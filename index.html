@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sabor & Arte - Versão Estática</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <script src="tailwind-config.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="site-root">
+
+      <nav class="nav">
+        <div class="brand">S&A</div>
+        <button id="openReservationTop" class="btn-link open-reservation">Reservas</button>
+      </nav>
+
+      <section class="hero">
+        <div class="hero-bg">
+          <img src="image/image 1.png" alt="Gourmet Dish" class="hero-bg__img" />
+          <div class="hero-bg__overlay"></div>
+        </div>
+
+        <div class="hero-content">
+          <h2 class="eyebrow">Sabor & Arte</h2>
+          <h1 class="hero-title"><span class="accent-light">Sabor</span> <span class="accent"> & </span> Arte</h1>
+          <p class="hero-sub">Sabores que encantam, experiências que marcam.</p>
+          <p class="hero-desc">Um restaurante gourmet que combina ingredientes frescos, receitas autorais e um ambiente acolhedor para transformar cada refeição em uma celebração.</p>
+
+          <div class="hero-actions">
+            <button class="btn btn-primary">Ver Cardápio</button>
+            <button id="openReservationHero" class="btn btn-outline open-reservation">Reservar Mesa</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about">
+        <div class="about-grid">
+          <div class="about-text">
+            <h2 class="about-title">Quem nós somos?<span class="about-q">?</span></h2>
+            <div class="about-copy">
+              <p>O Sabor & Arte é um restaurante gourmet criado para transformar cada refeição em uma experiência inesquecível. 
+                Nossa proposta une ingredientes selecionados, técnicas refinadas e receitas autorais que valorizam a criatividade 
+                e a harmonia de sabores.
+            </p>
+              <p>Mais do que servir pratos, buscamos despertar emoções. Em um ambiente elegante e acolhedor, oferecemos a combinação 
+                perfeita entre gastronomia contemporânea e o prazer de compartilhar bons momentos.
+            </p>
+              <p>Aqui, cada detalhe importa: da escolha dos insumos à apresentação dos pratos, tudo é pensado para encantar o paladar 
+                e marcar memórias. No Sabor & Arte, cada refeição é uma celebração da alta cozinha.
+            </p>
+            </div>
+          </div>
+
+          <div class="about-image">
+            <div class="about-image__back"></div>
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=2070&auto=format&fit=crop" alt="Interior do restaurante" class="about-image__img" />
+          </div>
+        </div>
+      </section>
+
+      <section class="section gallery">
+        <div class="maxwide">
+          <h2 class="gallery-title"><span>Nossa</span> 
+            <span class="accent-italic">Galeria</span>
+        </h2>
+
+          <div class="gallery-grid">
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=2070&auto=format&fit=crop" alt="Prato Gourmet 1" /></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?q=80&w=1974&auto=format&fit=crop" alt="Ambiente" /></div>
+            <div class="gallery-item"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=2070&auto=format&fit=crop" alt="Prato Gourmet 2" /></div>
+          </div>
+
+          <div class="center"><button class="btn btn-pill">Veja mais</button></div>
+        </div>
+      </section>
+
+      <section class="section info">
+        <div class="info-grid">
+          <div>
+            <h2 class="info-title">Venha nos conhecer</h2>
+            <p class="info-desc">No Sabor & Arte, cada refeição é uma experiência gourmet pensada para encantar todos os sentidos. 
+                Em um ambiente sofisticado e acolhedor, transformamos encontros em memórias inesquecíveis.
+            </p>
+            <div class="info-location">📍 Av. das Flores, 1280 — Bairro Nobre, São Paulo — SP</div>
+          </div>
+
+          <div class="info-right">
+            <div>
+              <h3 class="opens-title">Horário de Funcionamento:</h3>
+              <ul class="opens-list">
+                <li>Segunda a Sexta: 18h às 23h</li>
+                <li>Sábado: 12h às 23h</li>
+                <li>Domingo: 19h às 23h</li>
+              </ul>
+            </div>
+
+            <button class="btn btn-primary open-reservation">Reservar Mesa</button>
+          </div>
+        </div>
+      </section>
+
+<footer>
+    <div class="footer-container">
+        <div class="footer-brand">
+            <p class="footer-text">S&A</p>
+        </div>
+        <div class="footer-social">
+            <a href="https://www.facebook.com" target="_blank" aria-label="Link para o Facebook">
+                <img src="image/facebook.svg" alt="Ícone do Facebook">
+            </a>    
+            <a href="https://x.com/home" target="_blank" aria-label="Link para o X (Twitter)">
+                <img src="image/X.svg" alt="Ícone do X (antigo Twitter)">
+            </a>
+            <a href="https://www.instagram.com" target="_blank" aria-label="Link para o Instagram">
+                <img src="image/Instagram.svg" alt="Ícone do Instagram">
+            </a>
+        </div>
+    </div>
+    <div class="footer-legal">
+        <p>&copy; 2024 Acesso para Todos. Todos os direitos reservados.</p>
+    </div>
+</footer>
+
+      <div id="chatModal" class="modal hidden">
+        <div class="modal-window">
+          <div class="modal-header">
+            <div>
+              <h3 class="modal-title">Concierge Virtual</h3>
+              <p class="modal-sub">Assistente Sabor & Arte</p>
+            </div>
+            <button id="closeModal" class="modal-close">&times;</button>
+          </div>
+
+          <div id="messages" class="modal-body">
+            <div class="msg msg-left">Olá. Seja bem-vindo ao Sabor & Arte. Em que posso ajudá-lo hoje? 
+                Gostaria de fazer uma reserva ou conhecer nosso menu?
+            </div>
+          </div>
+
+          <div class="modal-footer">
+            <input id="chatInput" type="text" placeholder="Digite sua mensagem..." />
+            <button id="sendChat" class="btn-send">Enviar</button>
+          </div>
+        </div>
+      </div>
+
+    </main>
+
+    <script src="scripts.js"></script>
+  </body>
+</html>
